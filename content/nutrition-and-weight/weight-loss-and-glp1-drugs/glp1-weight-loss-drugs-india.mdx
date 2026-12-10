@@ -1,0 +1,182 @@
+---
+title: "Semaglutide, tirzepatide and other weight-loss medicines in India: what the evidence says in 2026"
+description: "A sourced explainer on GLP-1 weight-loss medicines in India: how they work, what the big trials found, who they are approved for, the risks, what happens when you stop, fake products, and the weight-loss drugs that are banned or dangerous."
+slug: glp1-weight-loss-drugs-india
+hub: health
+category: nutrition-and-weight
+subcategory: weight-loss-and-glp1-drugs
+tags: [glp-1, semaglutide, tirzepatide, obesity, weight-loss-medicines, cdsco, india]
+type: supporting
+tldr: "Semaglutide and tirzepatide are weekly injections, first made for diabetes, that reduce appetite. In large trials, adults without diabetes lost about 15% (semaglutide 2.4 mg, 68 weeks) and about 21% (tirzepatide 15 mg, 72 weeks) of body weight on average. In India, CDSCO has approved orlistat, semaglutide and tirzepatide for weight management, and they are to be dispensed on a specialist's prescription. Most people regain much of the weight after stopping. Side effects are mostly stomach-related but can be serious. Buy only from licensed pharmacies, because fake pens have been found abroad."
+author: "Chirag Singhal"
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: true
+sources:
+  - https://www.nejm.org/doi/full/10.1056/NEJMoa2032183
+  - https://www.nejm.org/doi/10.1056/NEJMoa2206038
+  - https://pubmed.ncbi.nlm.nih.gov/35441470/
+  - https://sansad.in/getFile/annex/271/AU1896_n3TfGV.pdf
+  - https://sansad.in/getFile/annex/270/AU2824_cQMKj5.pdf
+  - https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1122_rSHqFl.pdf
+  - https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc202641837401.pdf
+  - https://www.thelancet.com/journals/landia/article/PIIS2213-8587(23)00119-5/fulltext
+  - https://www.sciencedirect.com/science/article/pii/S187140212400050X
+  - https://pubmed.ncbi.nlm.nih.gov/39824205/
+  - https://www.who.int/news/item/19-06-2024-medical-product-alert-n-2-2024--falsified-ozempic-(semaglutide)
+  - https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadConsumer/banneddrugs.pdf
+  - https://www.newindianexpress.com/business/2025/Jun/24/novo-nordisk-rolls-out-its-much-awaited-obesity-drug-wegovy-in-india
+  - https://nin.res.in/dietaryguidelines/pdfjs/locale/DGI_2024.pdf
+---
+
+<NotAdvice kind="medical" />
+
+<Callout type="warning" title="This page gives no doses">
+
+This explainer covers how these medicines work, what trials found and what Indian rules say. It does not tell anyone what to take or how much. Weight-loss medicines need a doctor who knows your full health history.
+
+</Callout>
+
+## In short
+
+A new group of medicines has changed how doctors treat obesity. The best known are **semaglutide** (sold as Wegovy for weight and Ozempic for diabetes) and **tirzepatide** (sold as Mounjaro). They are weekly injections that copy gut hormones. They make people feel full sooner and eat less.
+
+In India, these medicines became widely available in 2025 and 2026. Prices fell after the main Indian patent on semaglutide was reported to expire in March 2026 and generic makers entered. [LIKELY] Demand is high, and so is misinformation. This post sets out what is known, with sources.
+
+## Why India cares about weight
+
+The ICMR-INDIAB study, published in *The Lancet Diabetes and Endocrinology* in 2023, estimated for 2021:
+
+<Chart
+  type="bar"
+  title="Estimated adults affected in India (ICMR-INDIAB, 2021 data)"
+  unit="million"
+  data={[
+    { "label": "Abdominal obesity", "value": 351 },
+    { "label": "Hypertension", "value": 315 },
+    { "label": "Generalised obesity", "value": 254 },
+    { "label": "Prediabetes", "value": 136 },
+    { "label": "Diabetes", "value": 101 }
+  ]}
+  x="label"
+  y="value"
+  source="Anjana et al, Lancet Diabetes and Endocrinology 2023 (ICMR-INDIAB-17)"
+/>
+
+That is about 28.6% of adults with generalised obesity and 39.5% with abdominal obesity. South Asians tend to develop diabetes and heart disease at a lower body mass index than Europeans, which is why Indian experts use lower cut-offs.
+
+### How obesity is now defined
+
+Two 2025 papers changed the definitions.
+
+- **For Asian Indians**, a group led by Anoop Misra proposed a revised definition. Stage 1 obesity is a BMI above 23 kg/m² without effects on organ function or daily life. Stage 2 adds excess abdominal fat (by waist size or waist-to-height ratio) together with effects on health or function.
+- **Globally**, a Lancet Commission proposed separating *clinical obesity*, where excess fat is already harming organs or daily activities, from *preclinical obesity*, where it is not yet.
+
+The two frameworks are related but do not map one to one. Both move away from BMI alone, and both ask whether extra fat is already affecting health.
+
+## How GLP-1 medicines work
+
+GLP-1 (glucagon-like peptide-1) is a hormone the gut releases after a meal. It tells the pancreas to release insulin, slows the emptying of the stomach and acts on the brain to reduce hunger.
+
+- **Semaglutide** mimics GLP-1 and lasts about a week in the body.
+- **Tirzepatide** mimics both GLP-1 and a second gut hormone, GIP.
+- **Liraglutide** is an older, daily GLP-1 injection.
+- **Oral semaglutide** (Rybelsus) is a tablet, used mainly for diabetes in India.
+
+```mermaid
+flowchart LR
+    A[Weekly injection] --> B[Acts like gut hormones]
+    B --> C[Brain: less hunger]
+    B --> D[Stomach empties slower]
+    B --> E[Pancreas: more insulin after meals]
+    C --> F[Eat less]
+    D --> F
+    F --> G[Weight loss over months]
+```
+
+## What the big trials found
+
+| Trial | Medicine | People | Average weight change | Placebo |
+| --- | --- | --- | --- | --- |
+| STEP 1 (NEJM 2021) | Semaglutide 2.4 mg weekly, with lifestyle support | Adults with overweight or obesity, without diabetes | About -14.9% at 68 weeks | About -2.4% |
+| SURMOUNT-1 (NEJM 2022) | Tirzepatide 15 mg weekly | Adults with obesity, without diabetes | About -20.9% at 72 weeks | About -3.1% |
+
+These were separate trials with different people, so the numbers should not be read as a head-to-head result. Averages also hide a wide range: some people lose much more, some much less.
+
+### What happens when you stop
+
+The STEP 1 extension followed some participants for a year after semaglutide and lifestyle support ended. On average they regained about two-thirds of the weight they had lost. By week 120 they were still about 5.6% below their starting weight, compared with 0.1% in the placebo group.
+
+The practical meaning is that, for many people, these medicines work while they are being taken. Doctors increasingly treat obesity as a long-term condition, like high blood pressure, rather than something a short course cures.
+
+## Who they are approved for in India
+
+According to parliamentary answers from the health ministry:
+
+- CDSCO has approved **orlistat, semaglutide and tirzepatide** for obesity or weight management.
+- GLP-1 medicines are approved for type 2 diabetes in adults and for chronic weight management in adults with specified medical conditions, under each product's label.
+- Retail sale for weight management is to be on a prescription from an endocrinologist or an internal medicine specialist.
+- CDSCO issued an advisory on 10 March 2026 telling manufacturers and marketers to keep sale and promotion within the approved indications, and a further advisory on 27 March 2026 to state drug controllers about approval conditions and label warnings. [LIKELY: dates from official search results]
+
+Launch dates reported in the press were March 2025 for Mounjaro, June 2025 for Wegovy and December 2025 for Ozempic. [LIKELY]
+
+These are not cosmetic medicines for losing a few kilograms before a wedding. The approvals are for people with obesity, or overweight with weight-related illness, under medical care.
+
+## Side effects and risks
+
+The most common side effects are stomach-related: nausea, vomiting, diarrhoea and constipation. They are usually worst when the dose is increased and often settle. Other points doctors watch:
+
+- **Gallbladder problems** and, rarely, **pancreatitis** have been reported.
+- **Dehydration** from vomiting or diarrhoea can strain the kidneys.
+- **Low blood sugar** is more likely if the person also takes insulin or sulfonylureas.
+- **Muscle loss.** Part of the weight lost is lean mass. Enough protein and strength training help protect muscle.
+- **Thyroid tumours.** Product labels in several countries carry a warning about a type of thyroid tumour seen in rodents, and the medicines are not used in people with a personal or family history of medullary thyroid cancer. Check the current Indian label for the exact wording.
+- **Pregnancy.** They are not used in pregnancy, and doctors advise stopping before trying to conceive.
+
+Anyone with severe stomach pain, persistent vomiting or signs of an allergic reaction while on these medicines should seek medical care urgently.
+
+## Food, activity and the medicines
+
+The medicines reduce appetite. They do not choose your food. The ICMR-NIN *Dietary Guidelines for Indians 2024* advise a varied plate drawn from at least eight food groups, with vegetables and fruits making up about half, and limits on salt, added sugar and ultra-processed foods. WHO advises adults to do 150 to 300 minutes of moderate activity a week and muscle-strengthening on at least two days. On a medicine that cuts appetite, protein and strength work matter even more.
+
+## Fake and grey-market products
+
+Demand creates fakes.
+
+- In June 2024 the WHO issued a medical product alert about three falsified batches of Ozempic found in Brazil, the UK and the US.
+- Online sellers in many countries sell "research" peptides and compounded versions that are not approved products.
+
+Buy only from a licensed pharmacy, on a valid prescription, and check the pack and batch. Our guide to [India's drug schedules and prescription rules](/blog/india-drug-schedules-h-h1-x-ndps/) explains why the chemist should ask for one.
+
+## Weight-loss drugs that are banned or dangerous
+
+Older weight-loss medicines and some products sold online are risky.
+
+- **Sibutramine** was prohibited for human use in India by gazette notification G.S.R. 82(E) on 10 February 2011, after evidence of heart attacks and strokes in a large trial.
+- **2,4-dinitrophenol (DNP)** is an industrial chemical sold online as a "fat burner". It has caused deaths from overheating and is not approved as a medicine anywhere. [LIKELY]
+- **Clenbuterol** is a veterinary and asthma drug in some countries, misused for weight loss, and can cause dangerous heart rhythm problems. [LIKELY]
+- **Thyroid hormone** taken without a thyroid problem, to speed metabolism, can cause heart rhythm problems and bone loss. [LIKELY]
+- **Drugs still in trials**, such as retatrutide and cagrilintide with semaglutide, are not approved in India. Products sold under these names online are not regulated medicines.
+
+"Herbal" slimming products have also been found abroad to contain hidden sibutramine or laxatives. If a supplement promises fast weight loss, be suspicious.
+
+## Older and other options
+
+- **Orlistat** reduces fat absorption from the gut. It is approved for weight management in India and is taken with meals. Its effect is smaller than GLP-1 medicines, and oily stools are a common side effect.
+- **Metformin** is a diabetes medicine that causes small weight loss in some people. It is not approved for weight loss alone.
+- **Bariatric surgery** is the most effective treatment for severe obesity and is offered in many government medical colleges. It has its own risks and needs long follow-up.
+
+## How India compares
+
+| | India | United Kingdom | United States |
+| --- | --- | --- | --- |
+| Semaglutide for weight | Approved; specialist prescription for weight management | Available on the NHS through specialist weight services under NICE criteria; also sold privately | FDA-approved (Wegovy); often not covered by insurance for weight alone |
+| Tirzepatide for weight | Approved | NICE-recommended with a phased NHS rollout | FDA-approved (Zepbound) |
+| BMI cut-offs used | Lower thresholds for Asian Indians (overweight from 23) | Lower thresholds for South Asian and some other ethnic groups in NICE guidance | Standard WHO cut-offs (overweight 25, obesity 30) |
+| Generics | Generic semaglutide launched after the 2026 patent expiry [LIKELY] | Patent still in force [LIKELY] | Patent still in force [LIKELY] |
+
+## How this post was made
+
+This post replaces a 7-part "weight loss medicine guide" from this site. That series ranked about 180 substances, gave doses and prices, and rated research chemicals and banned drugs. It was not safe to republish. This version keeps the useful parts (GLP-1 evidence, banned and dangerous substances, the trials pipeline) and drops dosing, product ranking and buying advice. Facts were checked against the NEJM trials, Indian parliamentary answers, CDSCO, WHO and ICMR sources on the last-checked date. The author is not a doctor and has no link with any drug maker or pharmacy. Ads are switched off on this page.

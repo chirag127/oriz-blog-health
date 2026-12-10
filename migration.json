@@ -1,0 +1,1229 @@
+{
+  "hub": "health",
+  "generated": "2026-12-11",
+  "sources_scanned": [
+    "oriz-site/content/blog (health series only)",
+    "oriz-site/src/content/library (no health-hub items: the 6 insurance articles belong to banking)",
+    "personal-finance-encyclopedia/legacy (no health-hub items: insurance duplicates belong to banking)"
+  ],
+  "counts": {
+    "total": 177,
+    "merged": 54,
+    "pending": 123
+  },
+  "items": [
+    {
+      "old_path": "oriz-site/content/blog/india-free-healthcare-guide/index.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-free-healthcare-guide/",
+      "new_slug": "free-healthcare-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/india-free-healthcare-guide/part-1-ayushman-bharat.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-free-healthcare-guide/part-1-ayushman-bharat/",
+      "new_slug": "free-healthcare-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/india-free-healthcare-guide/part-10-west-india.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-free-healthcare-guide/part-10-west-india/",
+      "new_slug": "state-health-schemes-india-compared",
+      "status": "pending",
+      "note": "Pillar has a state table; per-state detail (Delhi, UP, Maharashtra, Gujarat, Bihar, Jharkhand, North-East) needs its own post before the source is deleted."
+    },
+    {
+      "old_path": "oriz-site/content/blog/india-free-healthcare-guide/part-11-east-india.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-free-healthcare-guide/part-11-east-india/",
+      "new_slug": "state-health-schemes-india-compared",
+      "status": "pending",
+      "note": "Pillar has a state table; per-state detail (Delhi, UP, Maharashtra, Gujarat, Bihar, Jharkhand, North-East) needs its own post before the source is deleted."
+    },
+    {
+      "old_path": "oriz-site/content/blog/india-free-healthcare-guide/part-12-cancer.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-free-healthcare-guide/part-12-cancer/",
+      "new_slug": "free-healthcare-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/india-free-healthcare-guide/part-13-cardiac.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-free-healthcare-guide/part-13-cardiac/",
+      "new_slug": "free-healthcare-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/india-free-healthcare-guide/part-14-mental-health.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-free-healthcare-guide/part-14-mental-health/",
+      "new_slug": "mental-health-help-india-tele-manas",
+      "status": "merged",
+      "note": "Also summarised in the pillar."
+    },
+    {
+      "old_path": "oriz-site/content/blog/india-free-healthcare-guide/part-15-epilepsy-neuro.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-free-healthcare-guide/part-15-epilepsy-neuro/",
+      "new_slug": "free-healthcare-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/india-free-healthcare-guide/part-16-kidney.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-free-healthcare-guide/part-16-kidney/",
+      "new_slug": "free-healthcare-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/india-free-healthcare-guide/part-17-maternity.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-free-healthcare-guide/part-17-maternity/",
+      "new_slug": "free-healthcare-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/india-free-healthcare-guide/part-18-eye-dental-ortho.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-free-healthcare-guide/part-18-eye-dental-ortho/",
+      "new_slug": "free-healthcare-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/india-free-healthcare-guide/part-19-state-ranking.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-free-healthcare-guide/part-19-state-ranking/",
+      "new_slug": "free-healthcare-india-guide",
+      "status": "merged",
+      "note": "Opinion ranking dropped on purpose; scheme facts kept."
+    },
+    {
+      "old_path": "oriz-site/content/blog/india-free-healthcare-guide/part-2-central-hospitals.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-free-healthcare-guide/part-2-central-hospitals/",
+      "new_slug": "free-healthcare-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/india-free-healthcare-guide/part-20-faq-helplines.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-free-healthcare-guide/part-20-faq-helplines/",
+      "new_slug": "free-healthcare-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/india-free-healthcare-guide/part-3-state-hospitals.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-free-healthcare-guide/part-3-state-hospitals/",
+      "new_slug": "free-healthcare-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/india-free-healthcare-guide/part-4-free-medicines.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-free-healthcare-guide/part-4-free-medicines/",
+      "new_slug": "free-healthcare-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/india-free-healthcare-guide/part-5-rajasthan.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-free-healthcare-guide/part-5-rajasthan/",
+      "new_slug": "free-healthcare-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/india-free-healthcare-guide/part-6-kerala.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-free-healthcare-guide/part-6-kerala/",
+      "new_slug": "free-healthcare-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/india-free-healthcare-guide/part-7-tamil-nadu.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-free-healthcare-guide/part-7-tamil-nadu/",
+      "new_slug": "free-healthcare-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/india-free-healthcare-guide/part-8-odisha.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-free-healthcare-guide/part-8-odisha/",
+      "new_slug": "free-healthcare-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/india-free-healthcare-guide/part-9-north-india.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-free-healthcare-guide/part-9-north-india/",
+      "new_slug": "state-health-schemes-india-compared",
+      "status": "pending",
+      "note": "Pillar has a state table; per-state detail (Delhi, UP, Maharashtra, Gujarat, Bihar, Jharkhand, North-East) needs its own post before the source is deleted."
+    },
+    {
+      "old_path": "oriz-site/content/blog/free-healthcare-bhubaneswar/index.mdx",
+      "old_url_guess": "https://oriz.in/blog/free-healthcare-bhubaneswar/",
+      "new_slug": "free-healthcare-india-guide",
+      "status": "merged",
+      "note": "Odisha schemes (GJAY, Niramaya, NIDAN) and the moved-for-work example are in the pillar."
+    },
+    {
+      "old_path": "oriz-site/content/blog/free-healthcare-bhubaneswar/part-1-central-vs-state.mdx",
+      "old_url_guess": "https://oriz.in/blog/free-healthcare-bhubaneswar/part-1-central-vs-state/",
+      "new_slug": "free-healthcare-india-guide",
+      "status": "merged",
+      "note": "Odisha schemes (GJAY, Niramaya, NIDAN) and the moved-for-work example are in the pillar."
+    },
+    {
+      "old_path": "oriz-site/content/blog/free-healthcare-bhubaneswar/part-10-specialist-care.mdx",
+      "old_url_guess": "https://oriz.in/blog/free-healthcare-bhubaneswar/part-10-specialist-care/",
+      "new_slug": "free-healthcare-india-guide",
+      "status": "merged",
+      "note": "Odisha schemes (GJAY, Niramaya, NIDAN) and the moved-for-work example are in the pillar."
+    },
+    {
+      "old_path": "oriz-site/content/blog/free-healthcare-bhubaneswar/part-11-maternity-child.mdx",
+      "old_url_guess": "https://oriz.in/blog/free-healthcare-bhubaneswar/part-11-maternity-child/",
+      "new_slug": "free-healthcare-india-guide",
+      "status": "merged",
+      "note": "Odisha schemes (GJAY, Niramaya, NIDAN) and the moved-for-work example are in the pillar."
+    },
+    {
+      "old_path": "oriz-site/content/blog/free-healthcare-bhubaneswar/part-12-faq-helplines.mdx",
+      "old_url_guess": "https://oriz.in/blog/free-healthcare-bhubaneswar/part-12-faq-helplines/",
+      "new_slug": "free-healthcare-india-guide",
+      "status": "merged",
+      "note": "Odisha schemes (GJAY, Niramaya, NIDAN) and the moved-for-work example are in the pillar."
+    },
+    {
+      "old_path": "oriz-site/content/blog/free-healthcare-bhubaneswar/part-2-aiims.mdx",
+      "old_url_guess": "https://oriz.in/blog/free-healthcare-bhubaneswar/part-2-aiims/",
+      "new_slug": "free-healthcare-bhubaneswar-odisha",
+      "status": "pending",
+      "note": "Local hospital detail for a future Odisha city post. Part 7 names a precise home locality; drop it in the rewrite."
+    },
+    {
+      "old_path": "oriz-site/content/blog/free-healthcare-bhubaneswar/part-3-capital-hospital.mdx",
+      "old_url_guess": "https://oriz.in/blog/free-healthcare-bhubaneswar/part-3-capital-hospital/",
+      "new_slug": "free-healthcare-bhubaneswar-odisha",
+      "status": "pending",
+      "note": "Local hospital detail for a future Odisha city post. Part 7 names a precise home locality; drop it in the rewrite."
+    },
+    {
+      "old_path": "oriz-site/content/blog/free-healthcare-bhubaneswar/part-4-bsky.mdx",
+      "old_url_guess": "https://oriz.in/blog/free-healthcare-bhubaneswar/part-4-bsky/",
+      "new_slug": "free-healthcare-india-guide",
+      "status": "merged",
+      "note": "Odisha schemes (GJAY, Niramaya, NIDAN) and the moved-for-work example are in the pillar."
+    },
+    {
+      "old_path": "oriz-site/content/blog/free-healthcare-bhubaneswar/part-5-niramaya-nidan.mdx",
+      "old_url_guess": "https://oriz.in/blog/free-healthcare-bhubaneswar/part-5-niramaya-nidan/",
+      "new_slug": "free-healthcare-india-guide",
+      "status": "merged",
+      "note": "Odisha schemes (GJAY, Niramaya, NIDAN) and the moved-for-work example are in the pillar."
+    },
+    {
+      "old_path": "oriz-site/content/blog/free-healthcare-bhubaneswar/part-6-private-hospitals.mdx",
+      "old_url_guess": "https://oriz.in/blog/free-healthcare-bhubaneswar/part-6-private-hospitals/",
+      "new_slug": "free-healthcare-bhubaneswar-odisha",
+      "status": "pending",
+      "note": "Local hospital detail for a future Odisha city post. Part 7 names a precise home locality; drop it in the rewrite."
+    },
+    {
+      "old_path": "oriz-site/content/blog/free-healthcare-bhubaneswar/part-7-niladri-vihar-map.mdx",
+      "old_url_guess": "https://oriz.in/blog/free-healthcare-bhubaneswar/part-7-niladri-vihar-map/",
+      "new_slug": "free-healthcare-bhubaneswar-odisha",
+      "status": "pending",
+      "note": "Local hospital detail for a future Odisha city post. Part 7 names a precise home locality; drop it in the rewrite."
+    },
+    {
+      "old_path": "oriz-site/content/blog/free-healthcare-bhubaneswar/part-8-pharmacy-guide.mdx",
+      "old_url_guess": "https://oriz.in/blog/free-healthcare-bhubaneswar/part-8-pharmacy-guide/",
+      "new_slug": "free-healthcare-india-guide",
+      "status": "merged",
+      "note": "Odisha schemes (GJAY, Niramaya, NIDAN) and the moved-for-work example are in the pillar."
+    },
+    {
+      "old_path": "oriz-site/content/blog/free-healthcare-bhubaneswar/part-9-emergency.mdx",
+      "old_url_guess": "https://oriz.in/blog/free-healthcare-bhubaneswar/part-9-emergency/",
+      "new_slug": "free-healthcare-india-guide",
+      "status": "merged",
+      "note": "Odisha schemes (GJAY, Niramaya, NIDAN) and the moved-for-work example are in the pillar."
+    },
+    {
+      "old_path": "oriz-site/content/blog/jan-aushadhi-encyclopedia/index.mdx",
+      "old_url_guess": "https://oriz.in/blog/jan-aushadhi-encyclopedia/",
+      "new_slug": "jan-aushadhi-generic-medicines-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/jan-aushadhi-encyclopedia/part-1-vision.mdx",
+      "old_url_guess": "https://oriz.in/blog/jan-aushadhi-encyclopedia/part-1-vision/",
+      "new_slug": "jan-aushadhi-generic-medicines-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/jan-aushadhi-encyclopedia/part-10-regulations.mdx",
+      "old_url_guess": "https://oriz.in/blog/jan-aushadhi-encyclopedia/part-10-regulations/",
+      "new_slug": "jan-aushadhi-generic-medicines-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/jan-aushadhi-encyclopedia/part-11-future-roadmap.mdx",
+      "old_url_guess": "https://oriz.in/blog/jan-aushadhi-encyclopedia/part-11-future-roadmap/",
+      "new_slug": "jan-aushadhi-generic-medicines-india",
+      "status": "merged",
+      "note": "Unverifiable stories and roadmap claims dropped."
+    },
+    {
+      "old_path": "oriz-site/content/blog/jan-aushadhi-encyclopedia/part-12-faq.mdx",
+      "old_url_guess": "https://oriz.in/blog/jan-aushadhi-encyclopedia/part-12-faq/",
+      "new_slug": "jan-aushadhi-generic-medicines-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/jan-aushadhi-encyclopedia/part-2-economics.mdx",
+      "old_url_guess": "https://oriz.in/blog/jan-aushadhi-encyclopedia/part-2-economics/",
+      "new_slug": "jan-aushadhi-generic-medicines-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/jan-aushadhi-encyclopedia/part-3-quality.mdx",
+      "old_url_guess": "https://oriz.in/blog/jan-aushadhi-encyclopedia/part-3-quality/",
+      "new_slug": "jan-aushadhi-generic-medicines-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/jan-aushadhi-encyclopedia/part-4-supply-chain.mdx",
+      "old_url_guess": "https://oriz.in/blog/jan-aushadhi-encyclopedia/part-4-supply-chain/",
+      "new_slug": "jan-aushadhi-generic-medicines-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/jan-aushadhi-encyclopedia/part-5-opening-store.mdx",
+      "old_url_guess": "https://oriz.in/blog/jan-aushadhi-encyclopedia/part-5-opening-store/",
+      "new_slug": "jan-aushadhi-generic-medicines-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/jan-aushadhi-encyclopedia/part-6-incentives.mdx",
+      "old_url_guess": "https://oriz.in/blog/jan-aushadhi-encyclopedia/part-6-incentives/",
+      "new_slug": "jan-aushadhi-generic-medicines-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/jan-aushadhi-encyclopedia/part-7-product-basket.mdx",
+      "old_url_guess": "https://oriz.in/blog/jan-aushadhi-encyclopedia/part-7-product-basket/",
+      "new_slug": "jan-aushadhi-generic-medicines-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/jan-aushadhi-encyclopedia/part-8-digital-tools.mdx",
+      "old_url_guess": "https://oriz.in/blog/jan-aushadhi-encyclopedia/part-8-digital-tools/",
+      "new_slug": "jan-aushadhi-generic-medicines-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/jan-aushadhi-encyclopedia/part-9-social-impact.mdx",
+      "old_url_guess": "https://oriz.in/blog/jan-aushadhi-encyclopedia/part-9-social-impact/",
+      "new_slug": "jan-aushadhi-generic-medicines-india",
+      "status": "merged",
+      "note": "Unverifiable stories and roadmap claims dropped."
+    },
+    {
+      "old_path": "oriz-site/content/blog/india-drug-scheduling/index.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-drug-scheduling/",
+      "new_slug": "india-drug-schedules-h-h1-x-ndps",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/india-drug-scheduling/part-1-schedule-h.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-drug-scheduling/part-1-schedule-h/",
+      "new_slug": "india-drug-schedules-h-h1-x-ndps",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/india-drug-scheduling/part-2-schedule-h1.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-drug-scheduling/part-2-schedule-h1/",
+      "new_slug": "india-drug-schedules-h-h1-x-ndps",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/india-drug-scheduling/part-3-schedule-x.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-drug-scheduling/part-3-schedule-x/",
+      "new_slug": "india-drug-schedules-h-h1-x-ndps",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/india-drug-scheduling/part-4-ndps-act.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-drug-scheduling/part-4-ndps-act/",
+      "new_slug": "india-drug-schedules-h-h1-x-ndps",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/india-drug-scheduling/part-5-prescription-abuse-crisis.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-drug-scheduling/part-5-prescription-abuse-crisis/",
+      "new_slug": "india-drug-schedules-h-h1-x-ndps",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/india-drug-scheduling/part-6-ai-fake-prescriptions.mdx",
+      "old_url_guess": "https://oriz.in/blog/india-drug-scheduling/part-6-ai-fake-prescriptions/",
+      "new_slug": "india-drug-schedules-h-h1-x-ndps",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/weight-loss-guide/index.mdx",
+      "old_url_guess": "https://oriz.in/blog/weight-loss-guide/",
+      "new_slug": "glp1-weight-loss-drugs-india",
+      "status": "merged",
+      "note": "Dosing, prices and product ratings removed."
+    },
+    {
+      "old_path": "oriz-site/content/blog/weight-loss-guide/part-1-budget.mdx",
+      "old_url_guess": "https://oriz.in/blog/weight-loss-guide/part-1-budget/",
+      "new_slug": "weight-loss-medicines-beyond-glp1-india",
+      "status": "pending",
+      "note": "Rewrite as an evidence explainer with no doses, prices or rankings."
+    },
+    {
+      "old_path": "oriz-site/content/blog/weight-loss-guide/part-2-midrange.mdx",
+      "old_url_guess": "https://oriz.in/blog/weight-loss-guide/part-2-midrange/",
+      "new_slug": "weight-loss-medicines-beyond-glp1-india",
+      "status": "pending",
+      "note": "Rewrite as an evidence explainer with no doses, prices or rankings."
+    },
+    {
+      "old_path": "oriz-site/content/blog/weight-loss-guide/part-3-glp1.mdx",
+      "old_url_guess": "https://oriz.in/blog/weight-loss-guide/part-3-glp1/",
+      "new_slug": "glp1-weight-loss-drugs-india",
+      "status": "merged",
+      "note": "Dosing, prices and product ratings removed."
+    },
+    {
+      "old_path": "oriz-site/content/blog/weight-loss-guide/part-4-experimental.mdx",
+      "old_url_guess": "https://oriz.in/blog/weight-loss-guide/part-4-experimental/",
+      "new_slug": "glp1-weight-loss-drugs-india",
+      "status": "merged",
+      "note": "Dosing, prices and product ratings removed."
+    },
+    {
+      "old_path": "oriz-site/content/blog/weight-loss-guide/part-5-banned.mdx",
+      "old_url_guess": "https://oriz.in/blog/weight-loss-guide/part-5-banned/",
+      "new_slug": "glp1-weight-loss-drugs-india",
+      "status": "merged",
+      "note": "Dosing, prices and product ratings removed."
+    },
+    {
+      "old_path": "oriz-site/content/blog/weight-loss-guide/part-6-supplements.mdx",
+      "old_url_guess": "https://oriz.in/blog/weight-loss-guide/part-6-supplements/",
+      "new_slug": "weight-loss-supplements-evidence-india",
+      "status": "pending",
+      "note": "Evidence-graded supplement post; no buying advice."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/escitalopram/part-1-usage-dosage-buying.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/escitalopram/part-1-usage-dosage-buying/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/escitalopram/part-2-side-effects-warnings.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/escitalopram/part-2-side-effects-warnings/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/escitalopram/part-3-interactions-monitoring-faqs.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/escitalopram/part-3-interactions-monitoring-faqs/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/index.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/lorazepam/part-1-usage-dosage-buying.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/lorazepam/part-1-usage-dosage-buying/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/lorazepam/part-2-side-effects-warnings.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/lorazepam/part-2-side-effects-warnings/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/lorazepam/part-3-interactions-monitoring-faqs.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/lorazepam/part-3-interactions-monitoring-faqs/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/olanzapine/part-1-usage-dosage-buying.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/olanzapine/part-1-usage-dosage-buying/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/olanzapine/part-2-side-effects-warnings.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/olanzapine/part-2-side-effects-warnings/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/olanzapine/part-3-interactions-monitoring-faqs.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/olanzapine/part-3-interactions-monitoring-faqs/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/propranolol/part-1-usage-dosage-buying.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/propranolol/part-1-usage-dosage-buying/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/propranolol/part-2-side-effects-warnings.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/propranolol/part-2-side-effects-warnings/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/propranolol/part-3-interactions-monitoring-faqs.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/propranolol/part-3-interactions-monitoring-faqs/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/sodium-valproate/part-1-usage-dosage-buying.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/sodium-valproate/part-1-usage-dosage-buying/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/sodium-valproate/part-2-side-effects-warnings.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/sodium-valproate/part-2-side-effects-warnings/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/sodium-valproate/part-3-interactions-monitoring-faqs.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/sodium-valproate/part-3-interactions-monitoring-faqs/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/summary/addiction-withdrawal-risks.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/summary/addiction-withdrawal-risks/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/summary/cardiovascular-heart-effects.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/summary/cardiovascular-heart-effects/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/summary/cognitive-memory-effects.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/summary/cognitive-memory-effects/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/summary/cost-pricing-jan-aushadhi.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/summary/cost-pricing-jan-aushadhi/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/summary/drug-interactions-danger.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/summary/drug-interactions-danger/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/summary/duration-clearance-time.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/summary/duration-clearance-time/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/summary/liver-kidney-toxicity.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/summary/liver-kidney-toxicity/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/summary/pregnancy-teratogenicity-risks.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/summary/pregnancy-teratogenicity-risks/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/summary/sedation-insomnia-energy.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/summary/sedation-insomnia-energy/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/summary/sexual-dysfunction-libido.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/summary/sexual-dysfunction-libido/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/summary/tapering-discontinuation-guidelines.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/summary/tapering-discontinuation-guidelines/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/bipolar-medicines/summary/weight-gain-loss-comparison.mdx",
+      "old_url_guess": "https://oriz.in/blog/bipolar-medicines/summary/weight-gain-loss-comparison/",
+      "new_slug": "bipolar-disorder-medicines-explained",
+      "status": "pending",
+      "note": "Rewrite per medicine class against NICE CG185, MHRA valproate rules and the IPS guideline; no dosing or buying sections. Source uses obsolete FDA letter categories."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/index.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-1-codeine.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-1-codeine/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-10-clonazepam.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-10-clonazepam/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-11-lorazepam.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-11-lorazepam/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-12-nitrazepam.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-12-nitrazepam/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-13-midazolam.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-13-midazolam/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-14-chlordiazepoxide.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-14-chlordiazepoxide/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-15-clobazam.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-15-clobazam/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-16-zolpidem.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-16-zolpidem/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-17-zopiclone.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-17-zopiclone/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-18-eszopiclone.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-18-eszopiclone/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-19-phenobarbital.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-19-phenobarbital/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-2-tramadol.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-2-tramadol/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-20-pentobarbital.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-20-pentobarbital/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-21-pregabalin.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-21-pregabalin/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-22-gabapentin.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-22-gabapentin/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-23-carisoprodol.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-23-carisoprodol/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-24-baclofen.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-24-baclofen/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-25-tizanidine.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-25-tizanidine/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-26-chlorzoxazone.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-26-chlorzoxazone/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-27-methylphenidate.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-27-methylphenidate/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-28-modafinil.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-28-modafinil/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-29-pseudoephedrine.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-29-pseudoephedrine/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-3-tapentadol.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-3-tapentadol/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-30-sibutramine.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-30-sibutramine/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-31-ketamine.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-31-ketamine/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-32-dextromethorphan.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-32-dextromethorphan/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-33-nitrous-oxide.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-33-nitrous-oxide/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-34-promethazine.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-34-promethazine/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-35-diphenhydramine.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-35-diphenhydramine/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-36-chlorpheniramine.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-36-chlorpheniramine/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-37-hydroxyzine.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-37-hydroxyzine/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-38-trihexyphenidyl.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-38-trihexyphenidyl/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-39-atropine.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-39-atropine/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-4-morphine.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-4-morphine/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-40-scopolamine.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-40-scopolamine/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-41-amitriptyline.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-41-amitriptyline/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-42-quetiapine.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-42-quetiapine/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-43-bupropion.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-43-bupropion/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-44-nandrolone.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-44-nandrolone/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-45-testosterone.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-45-testosterone/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-46-stanozolol.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-46-stanozolol/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-47-clenbuterol.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-47-clenbuterol/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-48-toluene.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-48-toluene/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-49-poppers.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-49-poppers/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-5-fentanyl.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-5-fentanyl/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-50-cannabis.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-50-cannabis/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-51a-mrp-opioids-benzos.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-51a-mrp-opioids-benzos/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-51b-mrp-gabapentinoids-relaxants.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-51b-mrp-gabapentinoids-relaxants/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-51c-mrp-antihistamines-antidepressants.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-51c-mrp-antihistamines-antidepressants/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-52-economic-rankings.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-52-economic-rankings/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-6-buprenorphine.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-6-buprenorphine/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-7-methadone.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-7-methadone/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-8-alprazolam.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-8-alprazolam/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/substance-use-education-india/part-9-diazepam.mdx",
+      "old_url_guess": "https://oriz.in/blog/substance-use-education-india/part-9-diazepam/",
+      "new_slug": "substance-use-harms-and-treatment-india",
+      "status": "pending",
+      "note": "Rewrite as harm, law and treatment explainers (addiction-alcohol-and-smoking); no use or sourcing detail."
+    },
+    {
+      "old_path": "oriz-site/content/blog/drugs-of-abuse-reference/index.mdx",
+      "old_url_guess": "https://oriz.in/blog/drugs-of-abuse-reference/",
+      "new_slug": "misused-prescription-drugs-india",
+      "status": "pending",
+      "note": "Merge with the substance-use rewrite."
+    },
+    {
+      "old_path": "oriz-site/content/blog/drugs-of-abuse-reference/part-1-opioids-mild.mdx",
+      "old_url_guess": "https://oriz.in/blog/drugs-of-abuse-reference/part-1-opioids-mild/",
+      "new_slug": "misused-prescription-drugs-india",
+      "status": "pending",
+      "note": "Merge with the substance-use rewrite."
+    },
+    {
+      "old_path": "oriz-site/content/blog/drugs-of-abuse-reference/part-10-anabolic-steroids.mdx",
+      "old_url_guess": "https://oriz.in/blog/drugs-of-abuse-reference/part-10-anabolic-steroids/",
+      "new_slug": "misused-prescription-drugs-india",
+      "status": "pending",
+      "note": "Merge with the substance-use rewrite."
+    },
+    {
+      "old_path": "oriz-site/content/blog/drugs-of-abuse-reference/part-2-opioids-strong.mdx",
+      "old_url_guess": "https://oriz.in/blog/drugs-of-abuse-reference/part-2-opioids-strong/",
+      "new_slug": "misused-prescription-drugs-india",
+      "status": "pending",
+      "note": "Merge with the substance-use rewrite."
+    },
+    {
+      "old_path": "oriz-site/content/blog/drugs-of-abuse-reference/part-3-benzodiazepines.mdx",
+      "old_url_guess": "https://oriz.in/blog/drugs-of-abuse-reference/part-3-benzodiazepines/",
+      "new_slug": "misused-prescription-drugs-india",
+      "status": "pending",
+      "note": "Merge with the substance-use rewrite."
+    },
+    {
+      "old_path": "oriz-site/content/blog/drugs-of-abuse-reference/part-4-z-drugs-sedatives.mdx",
+      "old_url_guess": "https://oriz.in/blog/drugs-of-abuse-reference/part-4-z-drugs-sedatives/",
+      "new_slug": "misused-prescription-drugs-india",
+      "status": "pending",
+      "note": "Merge with the substance-use rewrite."
+    },
+    {
+      "old_path": "oriz-site/content/blog/drugs-of-abuse-reference/part-5-gabapentinoids.mdx",
+      "old_url_guess": "https://oriz.in/blog/drugs-of-abuse-reference/part-5-gabapentinoids/",
+      "new_slug": "misused-prescription-drugs-india",
+      "status": "pending",
+      "note": "Merge with the substance-use rewrite."
+    },
+    {
+      "old_path": "oriz-site/content/blog/drugs-of-abuse-reference/part-6-stimulants.mdx",
+      "old_url_guess": "https://oriz.in/blog/drugs-of-abuse-reference/part-6-stimulants/",
+      "new_slug": "misused-prescription-drugs-india",
+      "status": "pending",
+      "note": "Merge with the substance-use rewrite."
+    },
+    {
+      "old_path": "oriz-site/content/blog/drugs-of-abuse-reference/part-7-dissociatives.mdx",
+      "old_url_guess": "https://oriz.in/blog/drugs-of-abuse-reference/part-7-dissociatives/",
+      "new_slug": "misused-prescription-drugs-india",
+      "status": "pending",
+      "note": "Merge with the substance-use rewrite."
+    },
+    {
+      "old_path": "oriz-site/content/blog/drugs-of-abuse-reference/part-8-anticholinergics.mdx",
+      "old_url_guess": "https://oriz.in/blog/drugs-of-abuse-reference/part-8-anticholinergics/",
+      "new_slug": "misused-prescription-drugs-india",
+      "status": "pending",
+      "note": "Merge with the substance-use rewrite."
+    },
+    {
+      "old_path": "oriz-site/content/blog/drugs-of-abuse-reference/part-9-muscle-relaxants-barbiturates.mdx",
+      "old_url_guess": "https://oriz.in/blog/drugs-of-abuse-reference/part-9-muscle-relaxants-barbiturates/",
+      "new_slug": "misused-prescription-drugs-india",
+      "status": "pending",
+      "note": "Merge with the substance-use rewrite."
+    },
+    {
+      "old_path": "oriz-site/content/blog/guide-to-solo-intimacy/part-1-dismantling-shame.mdx",
+      "old_url_guess": "https://oriz.in/blog/guide-to-solo-intimacy/part-1-dismantling-shame/",
+      "new_slug": "sexual-health-solo-and-porn-use",
+      "status": "pending",
+      "note": "Rewrite under sexual-and-reproductive-health with primary sources; sensitive true."
+    },
+    {
+      "old_path": "oriz-site/content/blog/guide-to-solo-intimacy/part-10-long-term-relationship-with-yourself.mdx",
+      "old_url_guess": "https://oriz.in/blog/guide-to-solo-intimacy/part-10-long-term-relationship-with-yourself/",
+      "new_slug": "sexual-health-solo-and-porn-use",
+      "status": "pending",
+      "note": "Rewrite under sexual-and-reproductive-health with primary sources; sensitive true."
+    },
+    {
+      "old_path": "oriz-site/content/blog/guide-to-solo-intimacy/part-2-health-benefits.mdx",
+      "old_url_guess": "https://oriz.in/blog/guide-to-solo-intimacy/part-2-health-benefits/",
+      "new_slug": "sexual-health-solo-and-porn-use",
+      "status": "pending",
+      "note": "Rewrite under sexual-and-reproductive-health with primary sources; sensitive true."
+    },
+    {
+      "old_path": "oriz-site/content/blog/guide-to-solo-intimacy/part-3-pornography-addiction.mdx",
+      "old_url_guess": "https://oriz.in/blog/guide-to-solo-intimacy/part-3-pornography-addiction/",
+      "new_slug": "sexual-health-solo-and-porn-use",
+      "status": "pending",
+      "note": "Rewrite under sexual-and-reproductive-health with primary sources; sensitive true."
+    },
+    {
+      "old_path": "oriz-site/content/blog/guide-to-solo-intimacy/part-4-rebooting-and-detox.mdx",
+      "old_url_guess": "https://oriz.in/blog/guide-to-solo-intimacy/part-4-rebooting-and-detox/",
+      "new_slug": "sexual-health-solo-and-porn-use",
+      "status": "pending",
+      "note": "Rewrite under sexual-and-reproductive-health with primary sources; sensitive true."
+    },
+    {
+      "old_path": "oriz-site/content/blog/guide-to-solo-intimacy/part-5-mindful-masturbation.mdx",
+      "old_url_guess": "https://oriz.in/blog/guide-to-solo-intimacy/part-5-mindful-masturbation/",
+      "new_slug": "sexual-health-solo-and-porn-use",
+      "status": "pending",
+      "note": "Rewrite under sexual-and-reproductive-health with primary sources; sensitive true."
+    },
+    {
+      "old_path": "oriz-site/content/blog/guide-to-solo-intimacy/part-6-toys-and-enhancements.mdx",
+      "old_url_guess": "https://oriz.in/blog/guide-to-solo-intimacy/part-6-toys-and-enhancements/",
+      "new_slug": "sexual-health-solo-and-porn-use",
+      "status": "pending",
+      "note": "Rewrite under sexual-and-reproductive-health with primary sources; sensitive true."
+    },
+    {
+      "old_path": "oriz-site/content/blog/guide-to-solo-intimacy/part-7-exploring-bisexuality-solo.mdx",
+      "old_url_guess": "https://oriz.in/blog/guide-to-solo-intimacy/part-7-exploring-bisexuality-solo/",
+      "new_slug": "sexual-health-solo-and-porn-use",
+      "status": "pending",
+      "note": "Rewrite under sexual-and-reproductive-health with primary sources; sensitive true."
+    },
+    {
+      "old_path": "oriz-site/content/blog/guide-to-solo-intimacy/part-8-death-grip-syndrome.mdx",
+      "old_url_guess": "https://oriz.in/blog/guide-to-solo-intimacy/part-8-death-grip-syndrome/",
+      "new_slug": "sexual-health-solo-and-porn-use",
+      "status": "pending",
+      "note": "Rewrite under sexual-and-reproductive-health with primary sources; sensitive true."
+    },
+    {
+      "old_path": "oriz-site/content/blog/guide-to-solo-intimacy/part-9-balancing-solo-intimacy.mdx",
+      "old_url_guess": "https://oriz.in/blog/guide-to-solo-intimacy/part-9-balancing-solo-intimacy/",
+      "new_slug": "sexual-health-solo-and-porn-use",
+      "status": "pending",
+      "note": "Rewrite under sexual-and-reproductive-health with primary sources; sensitive true."
+    },
+    {
+      "old_path": "oriz-site/content/blog/suicide-in-cinema/index.mdx",
+      "old_url_guess": "https://oriz.in/blog/suicide-in-cinema/",
+      "new_slug": null,
+      "status": "pending",
+      "owner_hub": "leisure",
+      "note": "Film and series lists belong to the leisure hub; the health post links there."
+    },
+    {
+      "old_path": "oriz-site/content/blog/suicide-in-cinema/part-1-hollywood-classics.mdx",
+      "old_url_guess": "https://oriz.in/blog/suicide-in-cinema/part-1-hollywood-classics/",
+      "new_slug": null,
+      "status": "pending",
+      "owner_hub": "leisure",
+      "note": "Film and series lists belong to the leisure hub; the health post links there."
+    },
+    {
+      "old_path": "oriz-site/content/blog/suicide-in-cinema/part-10-resources-hope.mdx",
+      "old_url_guess": "https://oriz.in/blog/suicide-in-cinema/part-10-resources-hope/",
+      "new_slug": "mental-health-help-india-tele-manas",
+      "status": "merged",
+      "note": "Media effects and helplines merged; old helpline numbers replaced."
+    },
+    {
+      "old_path": "oriz-site/content/blog/suicide-in-cinema/part-2-modern-hollywood.mdx",
+      "old_url_guess": "https://oriz.in/blog/suicide-in-cinema/part-2-modern-hollywood/",
+      "new_slug": null,
+      "status": "pending",
+      "owner_hub": "leisure",
+      "note": "Film and series lists belong to the leisure hub; the health post links there."
+    },
+    {
+      "old_path": "oriz-site/content/blog/suicide-in-cinema/part-3-bollywood-indian.mdx",
+      "old_url_guess": "https://oriz.in/blog/suicide-in-cinema/part-3-bollywood-indian/",
+      "new_slug": null,
+      "status": "pending",
+      "owner_hub": "leisure",
+      "note": "Film and series lists belong to the leisure hub; the health post links there."
+    },
+    {
+      "old_path": "oriz-site/content/blog/suicide-in-cinema/part-4-asian-cinema.mdx",
+      "old_url_guess": "https://oriz.in/blog/suicide-in-cinema/part-4-asian-cinema/",
+      "new_slug": null,
+      "status": "pending",
+      "owner_hub": "leisure",
+      "note": "Film and series lists belong to the leisure hub; the health post links there."
+    },
+    {
+      "old_path": "oriz-site/content/blog/suicide-in-cinema/part-5-web-series.mdx",
+      "old_url_guess": "https://oriz.in/blog/suicide-in-cinema/part-5-web-series/",
+      "new_slug": null,
+      "status": "pending",
+      "owner_hub": "leisure",
+      "note": "Film and series lists belong to the leisure hub; the health post links there."
+    },
+    {
+      "old_path": "oriz-site/content/blog/suicide-in-cinema/part-6-documentaries.mdx",
+      "old_url_guess": "https://oriz.in/blog/suicide-in-cinema/part-6-documentaries/",
+      "new_slug": null,
+      "status": "pending",
+      "owner_hub": "leisure",
+      "note": "Film and series lists belong to the leisure hub; the health post links there."
+    },
+    {
+      "old_path": "oriz-site/content/blog/suicide-in-cinema/part-7-teen-coming-of-age.mdx",
+      "old_url_guess": "https://oriz.in/blog/suicide-in-cinema/part-7-teen-coming-of-age/",
+      "new_slug": null,
+      "status": "pending",
+      "owner_hub": "leisure",
+      "note": "Film and series lists belong to the leisure hub; the health post links there."
+    },
+    {
+      "old_path": "oriz-site/content/blog/suicide-in-cinema/part-8-controversy.mdx",
+      "old_url_guess": "https://oriz.in/blog/suicide-in-cinema/part-8-controversy/",
+      "new_slug": "mental-health-help-india-tele-manas",
+      "status": "merged",
+      "note": "Media effects and helplines merged; old helpline numbers replaced."
+    },
+    {
+      "old_path": "oriz-site/content/blog/suicide-in-cinema/part-9-complete-filmography.mdx",
+      "old_url_guess": "https://oriz.in/blog/suicide-in-cinema/part-9-complete-filmography/",
+      "new_slug": null,
+      "status": "pending",
+      "owner_hub": "leisure",
+      "note": "Film and series lists belong to the leisure hub; the health post links there."
+    },
+    {
+      "old_path": "oriz-site/content/blog/jan-aushadhi-generic-medicines-guide.mdx",
+      "old_url_guess": "https://oriz.in/blog/jan-aushadhi-generic-medicines-guide/",
+      "new_slug": "jan-aushadhi-generic-medicines-india",
+      "status": "merged"
+    }
+  ]
+}

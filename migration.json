@@ -8,8 +8,8 @@
   ],
   "counts": {
     "total": 177,
-    "merged": 161,
-    "pending": 16
+    "merged": 168,
+    "pending": 9
   },
   "items": [
     {
@@ -182,15 +182,15 @@
       "old_path": "oriz-site/content/blog/free-healthcare-bhubaneswar/part-2-aiims.mdx",
       "old_url_guess": "https://oriz.in/blog/free-healthcare-bhubaneswar/part-2-aiims/",
       "new_slug": "free-healthcare-bhubaneswar-odisha",
-      "status": "pending",
-      "note": "Local hospital detail for a future Odisha city post. Part 7 names a precise home locality; drop it in the rewrite."
+      "status": "merged",
+      "note": "Rewritten as a city hospital guide; personal residential locality, star ratings and unverified fee estimates removed."
     },
     {
       "old_path": "oriz-site/content/blog/free-healthcare-bhubaneswar/part-3-capital-hospital.mdx",
       "old_url_guess": "https://oriz.in/blog/free-healthcare-bhubaneswar/part-3-capital-hospital/",
       "new_slug": "free-healthcare-bhubaneswar-odisha",
-      "status": "pending",
-      "note": "Local hospital detail for a future Odisha city post. Part 7 names a precise home locality; drop it in the rewrite."
+      "status": "merged",
+      "note": "Rewritten as a city hospital guide; personal residential locality, star ratings and unverified fee estimates removed."
     },
     {
       "old_path": "oriz-site/content/blog/free-healthcare-bhubaneswar/part-4-bsky.mdx",
@@ -210,15 +210,15 @@
       "old_path": "oriz-site/content/blog/free-healthcare-bhubaneswar/part-6-private-hospitals.mdx",
       "old_url_guess": "https://oriz.in/blog/free-healthcare-bhubaneswar/part-6-private-hospitals/",
       "new_slug": "free-healthcare-bhubaneswar-odisha",
-      "status": "pending",
-      "note": "Local hospital detail for a future Odisha city post. Part 7 names a precise home locality; drop it in the rewrite."
+      "status": "merged",
+      "note": "Rewritten as a city hospital guide; personal residential locality, star ratings and unverified fee estimates removed."
     },
     {
       "old_path": "oriz-site/content/blog/free-healthcare-bhubaneswar/part-7-niladri-vihar-map.mdx",
       "old_url_guess": "https://oriz.in/blog/free-healthcare-bhubaneswar/part-7-niladri-vihar-map/",
       "new_slug": "free-healthcare-bhubaneswar-odisha",
-      "status": "pending",
-      "note": "Local hospital detail for a future Odisha city post. Part 7 names a precise home locality; drop it in the rewrite."
+      "status": "merged",
+      "note": "Rewritten as a city hospital guide; personal residential locality, star ratings and unverified fee estimates removed."
     },
     {
       "old_path": "oriz-site/content/blog/free-healthcare-bhubaneswar/part-8-pharmacy-guide.mdx",
@@ -367,15 +367,15 @@
       "old_path": "oriz-site/content/blog/weight-loss-guide/part-1-budget.mdx",
       "old_url_guess": "https://oriz.in/blog/weight-loss-guide/part-1-budget/",
       "new_slug": "weight-loss-medicines-beyond-glp1-india",
-      "status": "pending",
-      "note": "Rewrite as an evidence explainer with no doses, prices or rankings."
+      "status": "merged",
+      "note": "Rewritten as an evidence explainer with no doses, prices or rankings."
     },
     {
       "old_path": "oriz-site/content/blog/weight-loss-guide/part-2-midrange.mdx",
       "old_url_guess": "https://oriz.in/blog/weight-loss-guide/part-2-midrange/",
       "new_slug": "weight-loss-medicines-beyond-glp1-india",
-      "status": "pending",
-      "note": "Rewrite as an evidence explainer with no doses, prices or rankings."
+      "status": "merged",
+      "note": "Rewritten as an evidence explainer with no doses, prices or rankings."
     },
     {
       "old_path": "oriz-site/content/blog/weight-loss-guide/part-3-glp1.mdx",
@@ -402,8 +402,8 @@
       "old_path": "oriz-site/content/blog/weight-loss-guide/part-6-supplements.mdx",
       "old_url_guess": "https://oriz.in/blog/weight-loss-guide/part-6-supplements/",
       "new_slug": "weight-loss-supplements-evidence-india",
-      "status": "pending",
-      "note": "Evidence-graded supplement post; no buying advice."
+      "status": "merged",
+      "note": "Rewritten as an evidence-graded supplement explainer with no buying advice."
     },
     {
       "old_path": "oriz-site/content/blog/bipolar-medicines/escitalopram/part-1-usage-dosage-buying.mdx",

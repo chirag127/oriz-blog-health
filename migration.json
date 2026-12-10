@@ -8,8 +8,8 @@
   ],
   "counts": {
     "total": 177,
-    "merged": 168,
-    "pending": 9
+    "merged": 177,
+    "pending": 0
   },
   "items": [
     {
@@ -1136,18 +1136,18 @@
     {
       "old_path": "oriz-site/content/blog/suicide-in-cinema/index.mdx",
       "old_url_guess": "https://oriz.in/blog/suicide-in-cinema/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "suicide-in-films-and-series-watch-safely",
+      "status": "merged",
       "owner_hub": "leisure",
-      "note": "Film and series lists belong to the leisure hub; the health post links there."
+      "note": "Rewritten and merged in the leisure hub (oriz-blog-leisure, movies-tv/movies). The health post mental-health-help-india-tele-manas links to it."
     },
     {
       "old_path": "oriz-site/content/blog/suicide-in-cinema/part-1-hollywood-classics.mdx",
       "old_url_guess": "https://oriz.in/blog/suicide-in-cinema/part-1-hollywood-classics/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "suicide-in-films-and-series-watch-safely",
+      "status": "merged",
       "owner_hub": "leisure",
-      "note": "Film and series lists belong to the leisure hub; the health post links there."
+      "note": "Rewritten and merged in the leisure hub (oriz-blog-leisure, movies-tv/movies). The health post mental-health-help-india-tele-manas links to it."
     },
     {
       "old_path": "oriz-site/content/blog/suicide-in-cinema/part-10-resources-hope.mdx",
@@ -1159,50 +1159,50 @@
     {
       "old_path": "oriz-site/content/blog/suicide-in-cinema/part-2-modern-hollywood.mdx",
       "old_url_guess": "https://oriz.in/blog/suicide-in-cinema/part-2-modern-hollywood/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "suicide-in-films-and-series-watch-safely",
+      "status": "merged",
       "owner_hub": "leisure",
-      "note": "Film and series lists belong to the leisure hub; the health post links there."
+      "note": "Rewritten and merged in the leisure hub (oriz-blog-leisure, movies-tv/movies). The health post mental-health-help-india-tele-manas links to it."
     },
     {
       "old_path": "oriz-site/content/blog/suicide-in-cinema/part-3-bollywood-indian.mdx",
       "old_url_guess": "https://oriz.in/blog/suicide-in-cinema/part-3-bollywood-indian/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "suicide-in-films-and-series-watch-safely",
+      "status": "merged",
       "owner_hub": "leisure",
-      "note": "Film and series lists belong to the leisure hub; the health post links there."
+      "note": "Rewritten and merged in the leisure hub (oriz-blog-leisure, movies-tv/movies). The health post mental-health-help-india-tele-manas links to it."
     },
     {
       "old_path": "oriz-site/content/blog/suicide-in-cinema/part-4-asian-cinema.mdx",
       "old_url_guess": "https://oriz.in/blog/suicide-in-cinema/part-4-asian-cinema/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "suicide-in-films-and-series-watch-safely",
+      "status": "merged",
       "owner_hub": "leisure",
-      "note": "Film and series lists belong to the leisure hub; the health post links there."
+      "note": "Rewritten and merged in the leisure hub (oriz-blog-leisure, movies-tv/movies). The health post mental-health-help-india-tele-manas links to it."
     },
     {
       "old_path": "oriz-site/content/blog/suicide-in-cinema/part-5-web-series.mdx",
       "old_url_guess": "https://oriz.in/blog/suicide-in-cinema/part-5-web-series/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "suicide-in-films-and-series-watch-safely",
+      "status": "merged",
       "owner_hub": "leisure",
-      "note": "Film and series lists belong to the leisure hub; the health post links there."
+      "note": "Rewritten and merged in the leisure hub (oriz-blog-leisure, movies-tv/movies). The health post mental-health-help-india-tele-manas links to it."
     },
     {
       "old_path": "oriz-site/content/blog/suicide-in-cinema/part-6-documentaries.mdx",
       "old_url_guess": "https://oriz.in/blog/suicide-in-cinema/part-6-documentaries/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "suicide-in-films-and-series-watch-safely",
+      "status": "merged",
       "owner_hub": "leisure",
-      "note": "Film and series lists belong to the leisure hub; the health post links there."
+      "note": "Rewritten and merged in the leisure hub (oriz-blog-leisure, movies-tv/movies). The health post mental-health-help-india-tele-manas links to it."
     },
     {
       "old_path": "oriz-site/content/blog/suicide-in-cinema/part-7-teen-coming-of-age.mdx",
       "old_url_guess": "https://oriz.in/blog/suicide-in-cinema/part-7-teen-coming-of-age/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "suicide-in-films-and-series-watch-safely",
+      "status": "merged",
       "owner_hub": "leisure",
-      "note": "Film and series lists belong to the leisure hub; the health post links there."
+      "note": "Rewritten and merged in the leisure hub (oriz-blog-leisure, movies-tv/movies). The health post mental-health-help-india-tele-manas links to it."
     },
     {
       "old_path": "oriz-site/content/blog/suicide-in-cinema/part-8-controversy.mdx",
@@ -1214,10 +1214,10 @@
     {
       "old_path": "oriz-site/content/blog/suicide-in-cinema/part-9-complete-filmography.mdx",
       "old_url_guess": "https://oriz.in/blog/suicide-in-cinema/part-9-complete-filmography/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "suicide-in-films-and-series-watch-safely",
+      "status": "merged",
       "owner_hub": "leisure",
-      "note": "Film and series lists belong to the leisure hub; the health post links there."
+      "note": "Rewritten and merged in the leisure hub (oriz-blog-leisure, movies-tv/movies). The health post mental-health-help-india-tele-manas links to it."
     },
     {
       "old_path": "oriz-site/content/blog/jan-aushadhi-generic-medicines-guide.mdx",

@@ -45,7 +45,7 @@ All five posts compile with `@mdx-js/mdx` 3.1.0 plus `remark-frontmatter` (0 err
 
 ## Migration (2026-12-11)
 
-- Sources: `oriz-site/content/blog` health series. The `oriz-site/src/content/library` and `personal-finance-encyclopedia/legacy` health-named items are insurance articles and belong to the banking hub, so none are listed here.
+- Sources: `oriz-site/content/blog` health series (the `oriz-site` repo was backed up and deleted on 2026-12-11). The `oriz-site/src/content/library` and `personal-finance-encyclopedia/legacy` health-named items are insurance articles and belong to the banking hub, so none are listed here.
 - `navigating-physical-relationships` (15) belongs to family and `blog-skin-brightening` (18) to style; they are not in this ledger.
 - 177 rows: 54 merged into the 5 new posts, 123 pending. Nothing is migrated as is.
 - Pending groups (123 files): `bipolar-medicines` (28), `substance-use-education-india` (55), `drugs-of-abuse-reference` (11), `guide-to-solo-intimacy` (10), `suicide-in-cinema` film lists for the leisure hub (9), Bhubaneswar hospital detail (4), state detail from `india-free-healthcare-guide` (3), and `weight-loss-guide` parts 1, 2 and 6 (3).

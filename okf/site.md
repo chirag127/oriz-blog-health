@@ -22,6 +22,11 @@ generated:
 - SEO: kit `buildMetadata` (canonical `https://oriz.in/blog/health/...`), JSON-LD Article, BreadcrumbList and FAQPage (only from a visible `## Frequently asked questions` / `## Common questions` section), `sitemap.xml`. robots.txt belongs to the oriz.in root.
 - Search: Pagefind indexes only `[data-pagefind-body]` (post articles) into `out/pagefind/`.
 
+## Repo location (2026-12-11)
+
+- Submodule of `chirag127/oriz-guides` at `hubs/oriz-blog-health/`; `oriz-guides` is the `guides/` submodule of `chirag127/oriz`.
+- No script, config or CI step uses a path outside this folder (checked after the move into the umbrella). The kit packages are the tarballs in `vendor/`, built from `oriz-kit`.
+
 ## Hosting (2026-12-11)
 
 - Worker `oriz-blog-health`, assets only: no `main`, `run_worker_first: false`, `not_found_handling: "404-page"`, `assets.base_path: "/blog/health"`.

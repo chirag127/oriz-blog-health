@@ -15,6 +15,7 @@ generated:
 - Posts are read and validated at build time by `lib/posts.ts` (valibot schema for the frontmatter contract in `decisions.md`). A wrong folder, unknown subcategory or duplicate slug fails the build.
 - MDX compiles at build time with `@mdx-js/mdx` plus `fumadocs-core` plugins (`remarkGfm`, `remarkHeading` for heading ids and the TOC). Local remark plugins: `remarkHubLinks` (rewrites `/blog/<slug>/` to `/blog/health/<slug>/`), `remarkMermaid`, `remarkNotAdviceMeta` (adds author and last-checked date), `remarkGlossary` (first use of each term in `lib/glossary.ts` gets a native HTML popover, no JS).
 - Fumadocs UI and fumadocs-mdx are not used. fumadocs-mdx 16.1 needs a bundler collection setup, and the round 18 build measured about 292 KB first-load JS for Fumadocs UI, which leaves no room under the 300 KB budget next to the kit shell [LIKELY]. The layout is the oriz-kit shell instead: header with oriz.in sections and the settings gear, left sidebar with categories and subcategories, right sidebar TOC (from 1280px) and an in-content "Contents" box.
+- Kit shell `@chirag127/layout` 0.2.0 (oriz-kit 83c9487, 2026-12-11): the desktop sidebar collapses to a 56 px rail and peeks a 256 px overlay on hover or keyboard focus without moving `main` [VERIFIED in a browser]. `app/globals.css` keeps the header search label (`[data-slot="search-label"]`) on one line, because `md:not-sr-only` resets `white-space` and the label wrapped to two lines at 1280 px. The hub has no runtime AI: TL;DR is frontmatter, so it does not use `@chirag127/oz-ai` or `@chirag127/ai-settings`.
 - Charts: data table in static HTML, recharts loads only near the viewport. Mermaid loads only near the viewport, source text is shown until then.
 - Ads: `components/ads/PageAds.tsx`. Pages with `sensitive: true` (and listings that show a sensitive post) render no `AdsProvider`, so the AdSense script is never requested. Ads also need `NEXT_PUBLIC_ADS_ENABLED`, `NEXT_PUBLIC_ADSENSE_CLIENT` and `NEXT_PUBLIC_ADSENSE_SLOT_INPAGE`, which are not set yet, so no ads show anywhere today.
 - Consent and analytics: `@chirag127/consent` banner; analytics IDs come from `NEXT_PUBLIC_*` env vars (not set yet).
@@ -25,7 +26,7 @@ generated:
 
 - Worker `oriz-blog-health`, assets only: no `main`, `run_worker_first: false`, `not_found_handling: "404-page"`, `assets.base_path: "/blog/health"`.
 - Preview: <https://oriz-blog-health.whyiswhen.workers.dev/blog/health/> [VERIFIED 200]. oriz.in routes are added by the Finalize stage, not here.
-- `scripts/check-files.ts` fails the build above 19,000 output files (735 on 2026-12-11).
+- `scripts/check-files.ts` fails the build above 19,000 output files (834 on 2026-12-11).
 - GitHub Actions: `ci.yml` (typecheck, lint, test, build, budget) and `deploy.yml` (same, then `wrangler deploy` with repo secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`).
 
 ## Commands

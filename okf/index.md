@@ -13,7 +13,7 @@ license: "MIT"
 ## Location (2026-12-11)
 
 - Repo `chirag127/oriz-blog-health`, a submodule of the blog umbrella `chirag127/oriz-guides` at `hubs/oriz-blog-health/`.
-- `oriz-guides` sits under the top umbrella `chirag127/oriz` as `guides/` (next to `apps/` = `oriz-apps` and `kit/` = `oriz-kit`).
+- `oriz-guides` sits under the top umbrella `chirag127/oriz-root` as `guides/` (next to `apps/` = `oriz-apps` and `kit/` = `oriz-kit`).
 - Cross-hub assets (blog index, RSS, redirects, cross-hub checks, taxonomy and blog rules) are in `oriz-guides`.
 
 ## Layout

@@ -24,7 +24,7 @@ generated:
 
 ## Repo location (2026-12-11)
 
-- Submodule of `chirag127/oriz-guides` at `hubs/oriz-blog-health/`; `oriz-guides` is the `guides/` submodule of `chirag127/oriz`.
+- Submodule of `chirag127/oriz-guides` at `hubs/oriz-blog-health/`; `oriz-guides` is the `guides/` submodule of `chirag127/oriz-root`.
 - No script, config or CI step uses a path outside this folder (checked after the move into the umbrella). The kit packages are the tarballs in `vendor/`, built from `oriz-kit`.
 
 ## Hosting (2026-12-11)

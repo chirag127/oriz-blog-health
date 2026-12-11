@@ -7,7 +7,7 @@ Read `okf/index.md` first for content rules, layout and commands.
 ## Location
 
 - This repo (`chirag127/oriz-blog-health`) is a Git submodule of the blog umbrella `chirag127/oriz-guides`, at `hubs/oriz-blog-health/`.
-- `chirag127/oriz-guides` is itself the `guides/` submodule of the top umbrella `chirag127/oriz` (home site, with `apps/` = `oriz-apps`, `guides/` = `oriz-guides`, `kit/` = `oriz-kit`).
+- `chirag127/oriz-guides` is itself the `guides/` submodule of the top umbrella `chirag127/oriz-root` (home site, with `apps/` = `oriz-apps`, `guides/` = `oriz-guides`, `kit/` = `oriz-kit`).
 - Shared blog assets (the `/blog/` index page, `/blog/rss.xml`, redirect list builder, cross-hub checks, taxonomy and blog rules, new-hub template) live in `oriz-guides`, not here.
 - The hub builds on its own: it uses no relative paths outside this folder. Kit packages come from the tarballs in `vendor/`.
 

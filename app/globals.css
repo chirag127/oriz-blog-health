@@ -10,14 +10,6 @@ html {
   scroll-padding-top: 1rem;
 }
 
-/* layout 0.2.0: md:not-sr-only resets white-space and overflow, so the header search label wraps to two lines
-   instead of truncating. Keep it on one line. */
-header [data-slot="search-label"] {
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
 .prose :where(table) {
   display: block;
   overflow-x: auto;
